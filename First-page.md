@@ -1,3 +1,10 @@
+# Table of Contents
+
+1. [Headings](#heading-1)
+2. [Table](#table)
+3. [Photo](#photo)
+4. [Link](#link)
+
 # Heading 1
 
 # Heading 2
