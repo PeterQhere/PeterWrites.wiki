@@ -29,5 +29,12 @@ I just created my first tech writing page!
 
 [Click here to register](www.talkingdrums.live)
 
+# Embed video
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=RxFSgH0--00"> 
+		<img src="https://img.youtube.com/vi/RxFSgH0--00/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 
 
