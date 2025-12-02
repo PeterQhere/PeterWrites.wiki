@@ -36,5 +36,13 @@ I just created my first tech writing page!
 	</a> 
 </div>
 
+# Quote 
+`We've God to thank`
+
+# Bullet
+* We've
+* God 
+* to 
+* thank
 
 
